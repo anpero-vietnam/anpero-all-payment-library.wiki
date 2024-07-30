@@ -13,16 +13,7 @@ Get the redirect URl, redirect the client to the payment gateway including Alepa
          Token= "nScDKVsTlaf8q2M7WkzS8c2CwqxE7q",
          ChecksumKey = "mGzAYcOtYlXJ7bcbmAkMgRZ5CsJvSN",
          MerchantPassword= "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCFkLliQPNHekG8T7PEI1l8P5kALF4pQUaLDWoclybS4WD2htd0ieN1covXlf"
-     };      
-     //0.Chỉ thanh toán ngay và trả góp với thẻ quốc tế
-     //1.Chỉ thanh toán ngay với thẻ quốc tế
-     //2.Chỉ thanh toán trả góp
-     //3.Thanh toán ngay với thẻ quốc tế và nội địa(ATM, IB, QRCODE, VIETQR, /BANK_TRANSFER_ONLINE), thanh /toán trả góp thiết lập
-     //allowDomestic =true
-     //4.Thanh toán ngay với thẻ quốc tế và nội
-     //địa(ATM, IB, QRCODE, VIETQR,
-     //BANK_TRANSFER_ONLINE) thiết lập
-     //allowDomestic = true
+     };          
     
      OrderModel order = new OrderModel
      {
