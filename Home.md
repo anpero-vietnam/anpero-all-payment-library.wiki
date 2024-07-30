@@ -41,3 +41,14 @@ Test function example
      postData.checkoutUrl
 }
 </pre>
+
+## Test card information
+ Loạithẻ /Sốthẻ /Ngàyhếthạn(mm/yy) /CVV(3digits)
+
+ Visa 4456530000001005 12/25 123
+
+ Visa 4456530000001096 12/25 123
+
+ MasterCard 5200000000001005 12/25 123
+
+ JCB 3566111111111113 12/25 12
