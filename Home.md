@@ -6,12 +6,12 @@ Url: https://alepay.vn/index#/alepay
 Get the redirect URl, redirect the client to the payment gateway including Alepay
 
 `
-            PaymentConfig config = new PaymentConfig{
-                PaymentCode= PaymentCode.Alepay,
-                Token= "nScDKVsTlaf8q2M7WkzS8c2CwqxE7q",
-                ChecksumKey = "mGzAYcOtYlXJ7bcbmAkMgRZ5CsJvSN",
-                MerchantPassword= "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCFkLliQPNHekG8T7PEI1l8P5kALF4pQUaLDWoclybS4WD2htd0ieN1covXlf"
-            };    `
+ PaymentConfig config = new PaymentConfig{
+       PaymentCode= PaymentCode.Alepay,
+       Token= "nScDKVsTlaf8q2M7WkzS8c2CwqxE7q",
+       ChecksumKey = "mGzAYcOtYlXJ7bcbmAkMgRZ5CsJvSN",
+       MerchantPassword= "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCFkLliQPNHekG8T7PEI1l8P5kALF4pQUaLDWoclybS4WD2htd0ieN1covXlf"
+;    `
 
 `   OrderModel order = new OrderModel
    {
