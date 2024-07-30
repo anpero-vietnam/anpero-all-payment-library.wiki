@@ -52,3 +52,27 @@ Test function example
  MasterCard 5200000000001005 12/25 123
 
  JCB 3566111111111113 12/25 12
+
+**After successful payment, Alepay portal will call the specified url with param "_transactionCode_"**
+
+They use this transactionCode to call Alepay again to check. Then you can update the order or do whatever you want
+Please replace the token variable with the **transactionCode **param passed from returnUrl = "https://yourpage.com/paymentcallback?transactionCode=xxxx",
+
+You can customize this url at the checkout Url step
+<pre>
+  [TestMethod]
+  public void TestAlepayCallback()
+  {
+      string token = string.Empty;
+      PaymentConfig config = new PaymentConfig
+      {
+          PaymentCode = PaymentCode.Alepay,
+          Token = "nScDKVsTlaf8q2M7WkzS8c2CwqxE7q",
+          ChecksumKey = "mGzAYcOtYlXJ7bcbmAkMgRZ5CsJvSN",
+          MerchantPassword = "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCFkLliQPNHekG8T7PEI1l8P5kALF4pQUaLDWoclybS4WD2htd0ieN1covXlf"
+      };        
+      IAllPayment paymentHelper = new AllPayment(config, true);
+      var postData = paymentHelper.ProcessCallBackData(token);
+      Assert.IsTrue(!string.IsNullOrEmpty(postData.code) && Convert.ToInt32(postData.code) == 0);
+  }
+</pre>
