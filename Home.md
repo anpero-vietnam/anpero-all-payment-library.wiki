@@ -5,6 +5,8 @@ to
 `AllPayment paymentHelper = new AllPayment(config, false);`
 ## **1. Alepay** 
 Url: https://alepay.vn/index#/alepay
+Sandbox register: https://alepay-v3-dev.nganluong.vn/merchant/vi/dashboard/register
+Get payment config url: https://alepay-v3-dev.nganluong.vn/merchant/vi/merchant/create
 
 Get the checkout Url, redirect the client to the payment gateway (ATM, IB, QRCODE, VIETQR, BANK_TRANSFER_ONLINE)
 Test function example
@@ -51,12 +53,14 @@ Test function example
 
  MasterCard 5200000000001005 12/25 123
 
- JCB 3566111111111113 12/25 12
+JCB 3566111111111113 12/25 12
+
+OPT : 1234
 
 **After successful payment, Alepay portal will call the specified url with param "_transactionCode_"**
 
 They use this transactionCode to call Alepay again to check. Then you can update the order or do whatever you want
-Please replace the token variable with the **transactionCode **param passed from returnUrl = "https://yourpage.com/paymentcallback?transactionCode=xxxx",
+Please replace the token variable with the **transactionCode **param passed from returnUrl = "https://yourpage.com/paymentcallback/?transactionCode=ALE00T7T4&errorCode=000&cancel=false",
 
 You can customize this url at the checkout Url step
 <pre>
