@@ -3,7 +3,7 @@
 ## **1. Alepay** 
 Url: https://alepay.vn/index#/alepay
 
-Get the redirect URl, redirect the client to the payment gateway including Alepay
+Get the redirect Url, redirect the client to the payment gateway (ATM, IB, QRCODE, VIETQR, BANK_TRANSFER_ONLINE)
 
 ` PaymentConfig config = new PaymentConfig{`
      `PaymentCode= PaymentCode.Alepay,`
@@ -32,6 +32,7 @@ Get the redirect URl, redirect the client to the payment gateway including Alepa
        `buyerPhone="0906006580",`
        `totalItem=1`
    `};`
+
    `IAllPayment paymentHelper = new AllPayment(config,true);`
    `var postData = paymentHelper.GetRedirectUrl(order);`
    `Assert.IsTrue(!string.IsNullOrEmpty(postData.code) && Convert.ToInt32(postData.code) == 0);`
