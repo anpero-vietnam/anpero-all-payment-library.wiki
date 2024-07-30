@@ -6,8 +6,7 @@ Url: https://alepay.vn/index#/alepay
 Get the redirect URl, redirect the client to the payment gateway including Alepay
 
 
-` public void TestAlepay()
- {
+`
      PaymentConfig config = new PaymentConfig{
          PaymentCode= PaymentCode.Alepay,
          Token= "nScDKVsTlaf8q2M7WkzS8c2CwqxE7q",
@@ -38,4 +37,4 @@ Get the redirect URl, redirect the client to the payment gateway including Alepa
      IAllPayment paymentHelper = new AllPayment(config,true);
      var postData = paymentHelper.GetRedirectUrl(order);
      Assert.IsTrue(!string.IsNullOrEmpty(postData.code) && Convert.ToInt32(postData.code) == 0);
-  }`
+  `
