@@ -1,3 +1,5 @@
+# This is an open source project, you have the right to use it for any reason
+
 # The library supports connecting to online payment gateways
 ### in case of PROD please update from
 `AllPayment paymentHelper = new AllPayment(config, true);`
